@@ -28,7 +28,7 @@ export default function HomePage() {
               <SectionIcon className="section-icon shrink-0" size={20} aria-hidden="true" />
               {copy.sections[id]}
             </h2>
-            <ul role="list" className="grid grid-cols-2 gap-2.5 min-[48rem]:grid-cols-3">
+            <ul role="list" className={`grid grid-cols-2 gap-2.5 ${id === "contact" ? "min-[56rem]:grid-cols-4" : "min-[48rem]:grid-cols-3"}`}>
               {links.map(({ brand, href, detail }) => {
                 const { name, icon, color } = brands[brand];
                 return (

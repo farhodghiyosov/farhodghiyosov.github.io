@@ -6,7 +6,7 @@ export const languageNames = {
 
 export type Locale = keyof typeof languageNames;
 export type SectionId = "contact" | "profiles" | "channels" | "work-and-learning";
-export type LinkDetail = "chat" | "profile" | "channel" | "videos" | "streams" | "invite";
+export type LinkDetail = "chat" | "profile" | "channel" | "videos" | "streams" | "invite" | "qr";
 
 type Translation = {
   language: string;
@@ -14,6 +14,7 @@ type Translation = {
   light: string;
   dark: string;
   title: string;
+  wechat: { back: string; scan: string; save: string };
   sections: Record<SectionId, string>;
   details: Record<LinkDetail, string>;
 };
@@ -31,7 +32,13 @@ export const translations: Record<Locale, Translation> = {
       channels: "Каналы и сообщества",
       "work-and-learning": "Работа и обучение",
     },
+    wechat: {
+      back: "К контактам",
+      scan: "Отсканируйте код в WeChat, чтобы добавить меня в друзья. На телефоне сохраните картинку и выберите её из галереи в сканере WeChat.",
+      save: "Скачать QR-код",
+    },
     details: {
+      qr: "QR-код",
       chat: "Личный чат",
       profile: "Профиль",
       channel: "Канал",
@@ -52,7 +59,13 @@ export const translations: Record<Locale, Translation> = {
       channels: "Каналҳо ва ҷомеаҳо",
       "work-and-learning": "Кор ва омӯзиш",
     },
+    wechat: {
+      back: "Ба мухотибон",
+      scan: "Барои маро ба дӯстӣ илова кардан, рамзро дар WeChat скан кунед. Дар телефон аксро захира кунед ва онро аз галерея дар сканери WeChat интихоб кунед.",
+      save: "Боргирии QR-рамз",
+    },
     details: {
+      qr: "QR-рамз",
       chat: "Паёми шахсӣ",
       profile: "Профил",
       channel: "Канал",
@@ -73,7 +86,13 @@ export const translations: Record<Locale, Translation> = {
       channels: "Channels and communities",
       "work-and-learning": "Work and learning",
     },
+    wechat: {
+      back: "Back to contacts",
+      scan: "Scan the code in WeChat to add me as a friend. On your phone, save the image and select it from your gallery in the WeChat scanner.",
+      save: "Download QR code",
+    },
     details: {
+      qr: "QR code",
       chat: "Direct message",
       profile: "Profile",
       channel: "Channel",

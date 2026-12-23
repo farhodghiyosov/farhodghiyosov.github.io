@@ -4,6 +4,7 @@ export const brands = {
   "telegram": { name: "Telegram", icon: "/brands/telegram.svg", color: "#1685b9" },
   "whatsapp": { name: "WhatsApp", icon: "/brands/whatsapp.svg", color: "#137a3a" },
   "max": { name: "MAX", icon: "/brands/max.png", color: "#6e1aff" },
+  "wechat": { name: "WeChat", icon: "/brands/wechat.svg", color: "#00a66d" },
   "instagram": { name: "Instagram", icon: "/brands/instagram.svg", color: "#b92570" },
   "threads": { name: "Threads", icon: "/brands/threads.svg", color: "#191622" },
   "x": { name: "X", icon: "/brands/x.svg", color: "#191622" },
@@ -21,7 +22,7 @@ export const brands = {
 
 type SocialLink = {
   brand: keyof typeof brands;
-  href: `https://${string}`;
+  href: `https://${string}` | "/wechat/";
   detail?: LinkDetail;
 };
 
@@ -37,6 +38,7 @@ export const socialSections: SocialSection[] = [
       { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" },
       { brand: "whatsapp", href: "https://wa.me/992979524884", detail: "chat" },
       { brand: "max", href: "https://max.ru/u/f9LHodD0cOJ_2BGKrPiW7b1AXCiKPaaF3U4Z5EetJlrox0q4EXkLG4DIxqs", detail: "profile" },
+      { brand: "wechat", href: "/wechat/", detail: "qr" },
     ],
   },
   {

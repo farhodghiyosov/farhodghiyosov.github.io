@@ -80,6 +80,7 @@ export default function ProfileShell({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = locale;
+    if (window.location.pathname !== "/") return;
     const title = translations[locale].title;
 
     function updateTitle() {
