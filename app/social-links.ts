@@ -34,8 +34,8 @@ export const socialSections: SocialSection[] = [
   {
     id: "contact",
     links: [
-      { brand: "telegram", href: "https://t.me/farhodghiyosov3", detail: "chat" },
-      { brand: "whatsapp", href: "https://wa.me/992718094884", detail: "chat" },
+      { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" },
+      { brand: "whatsapp", href: "https://wa.me/992979524884", detail: "chat" },
       { brand: "max", href: "https://max.ru/u/f9LHodD0cOJ_2BGKrPiW7b1AXCiKPaaF3U4Z5EetJlrox0q4EXkLG4DIxqs", detail: "profile" },
     ],
   },
