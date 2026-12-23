@@ -10,6 +10,7 @@ export const brands = {
   "x": { name: "X", icon: "/brands/x.svg", color: "#191622" },
   "facebook": { name: "Facebook", icon: "/brands/facebook.svg", color: "#0866ff" },
   "vk": { name: "VK", icon: "/brands/vk.svg", color: "#0077ff" },
+  "tiktok": { name: "TikTok", icon: "/brands/tiktok.svg", color: "#000000" },
   "youtube": { name: "YouTube", icon: "/brands/youtube.svg", color: "#d90000" },
   "twitch": { name: "Twitch", icon: "/brands/twitch.svg", color: "#783ad2" },
   "discord": { name: "Discord", icon: "/brands/discord.svg", color: "#5865f2" },
@@ -49,6 +50,7 @@ export const socialSections: SocialSection[] = [
       { brand: "x", href: "https://x.com/farhodghiyosov_" },
       { brand: "facebook", href: "https://www.facebook.com/farhodghiyosov" },
       { brand: "vk", href: "https://vk.ru/farhodghiyosov" },
+      { brand: "tiktok", href: "https://www.tiktok.com/@farhodghiyosov" },
     ],
   },
   {
