@@ -43,7 +43,7 @@ export const socialSections: SocialSection[] = [
     id: "profiles",
     links: [
       { brand: "instagram", href: "https://www.instagram.com/farhodghiyosov/" },
-      { brand: "threads", href: "https://www.threads.com/%40farhodghiyosov" },
+      { brand: "threads", href: "https://www.threads.com/@farhodghiyosov" },
       { brand: "x", href: "https://x.com/farhodghiyosov_" },
       { brand: "facebook", href: "https://www.facebook.com/farhodghiyosov" },
       { brand: "vk", href: "https://vk.ru/farhodghiyosov" },
