@@ -52,9 +52,9 @@ export const socialSections: SocialSection[] = [
   {
     id: "channels",
     links: [
-      { brand: "telegram", href: "https://t.me/farhodghiyosov_channels", detail: "channel" },
-      { brand: "whatsapp", href: "https://whatsapp.com/channel/0029Vb9utp4J93wZuhe9sP0U", detail: "channel" },
-      { brand: "youtube", href: "https://www.youtube.com/%40farhodghiyosov", detail: "videos" },
+      { brand: "telegram", href: "https://t.me/farhodghiyosov_c", detail: "channel" },
+      { brand: "whatsapp", href: "https://whatsapp.com/channel/0029VbEsYXF002TFlum4Tr0t", detail: "channel" },
+      { brand: "youtube", href: "https://youtube.com/@farhodghiyosov", detail: "videos" },
       { brand: "twitch", href: "https://www.twitch.tv/farhodghiyosov2", detail: "streams" },
       { brand: "discord", href: "https://discord.gg/SbPddnRHw", detail: "invite" },
     ],
