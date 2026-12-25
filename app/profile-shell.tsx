@@ -1,7 +1,9 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { profile } from "./profile";
 import {
+  ArrowLeft,
   ChevronDown,
   Globe2,
   Moon,
@@ -22,8 +24,12 @@ type Theme = "light" | "dark";
 
 const LocaleContext = createContext<Locale>("ru");
 
+export function useLocale() {
+  return useContext(LocaleContext);
+}
+
 export function useProfileCopy() {
-  return translations[useContext(LocaleContext)];
+  return translations[useLocale()];
 }
 
 const themeOptions = [
@@ -32,6 +38,7 @@ const themeOptions = [
 ] as const;
 
 export default function ProfileShell({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
   const [locale, setLocale] = useState<Locale>("ru");
   const [theme, setTheme] = useState<Theme | null>(null);
   const manualLanguage = useRef(false);
@@ -145,6 +152,11 @@ export default function ProfileShell({ children }: { children: ReactNode }) {
     <LocaleContext.Provider value={locale}>
       <main className="mx-auto w-[calc(100%-2rem)] max-w-5xl pt-4 pb-10 sm:w-[calc(100%-2.5rem)] sm:pt-7 sm:pb-14">
         <div className="mb-3 flex flex-wrap items-center justify-end gap-2 sm:mb-4">
+          {(pathname === "/about" || pathname === "/about/") && (
+            <a href="/" className="mr-auto inline-flex min-h-11 items-center gap-2 text-sm font-semibold hover:underline">
+              <ArrowLeft size={18} aria-hidden="true" /> {copy.back}
+            </a>
+          )}
           <div className="control-shell flex items-center gap-1 p-1" role="group" aria-label={copy.theme}>
             {themeOptions.map(({ value, Icon }) => (
               <button

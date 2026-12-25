@@ -1,3 +1,4 @@
+import "./about.css";
 import { profile } from "../profile";
 import { translations } from "../locales";
 import About from "./about";

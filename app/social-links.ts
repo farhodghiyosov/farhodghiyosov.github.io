@@ -32,10 +32,16 @@ export type SocialSection = {
   links: SocialLink[];
 };
 
+export const telegram = { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" } as const;
+
+export const linkedin = { brand: "linkedin", href: "https://www.linkedin.com/in/farhodghiyosov" } as const;
+
+export const github = { brand: "github", href: "https://github.com/farhodghiyosov" } as const;
+
 export const contactSection: SocialSection = {
   id: "contact",
   links: [
-    { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" },
+    telegram,
     { brand: "whatsapp", href: "https://wa.me/992979524884", detail: "chat" },
     { brand: "max", href: "https://max.ru/u/f9LHodD0cOJ_2BGKrPiW7b1AXCiKPaaF3U4Z5EetJlrox0q4EXkLG4DIxqs", detail: "profile" },
     { brand: "wechat", href: "/wechat/", detail: "qr" },
@@ -68,8 +74,8 @@ export const socialSections: SocialSection[] = [
   {
     id: "work-and-learning",
     links: [
-      { brand: "linkedin", href: "https://www.linkedin.com/in/farhodghiyosov" },
-      { brand: "github", href: "https://github.com/farhodghiyosov" },
+      linkedin,
+      github,
       { brand: "stack-overflow", href: "https://stackoverflow.com/users/20864153/farhod-ghiyosov" },
       { brand: "duolingo", href: "https://www.duolingo.com/profile/farhodghiyosov" },
       { brand: "tandem", href: "https://app.tandem.net/members/farhodghiyosov" },
