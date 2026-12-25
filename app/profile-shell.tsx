@@ -1,5 +1,6 @@
 "use client";
 
+import { profile } from "./profile";
 import {
   ChevronDown,
   Globe2,
@@ -80,8 +81,11 @@ export default function ProfileShell({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = locale;
-    if (window.location.pathname !== "/") return;
-    const title = translations[locale].title;
+    const { pathname } = window.location;
+    if (pathname !== "/" && pathname !== "/about" && pathname !== "/about/") return;
+    const title = pathname !== "/"
+      ? `${profile.name} — ${copy.about.label}`
+      : copy.title;
 
     function updateTitle() {
       if (document.title !== title) {
@@ -94,7 +98,7 @@ export default function ProfileShell({ children }: { children: ReactNode }) {
     metadata.observe(document.head, { childList: true, subtree: true, characterData: true });
     updateTitle();
     return () => metadata.disconnect();
-  }, [locale]);
+  }, [copy, locale]);
 
   useEffect(() => {
     const system = window.matchMedia("(prefers-color-scheme: dark)");

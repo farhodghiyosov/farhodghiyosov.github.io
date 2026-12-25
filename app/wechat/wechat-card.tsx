@@ -7,11 +7,11 @@ import { useProfileCopy } from "../profile-shell";
 import { brands } from "../social-links";
 
 export default function WeChatCard() {
-  const { wechat, details } = useProfileCopy();
+  const { back, wechat, details } = useProfileCopy();
   return (
     <div className="mx-auto max-w-md">
       <a href="/#contact" className="mb-3 inline-flex items-center gap-2 py-2 hover:underline">
-        <ArrowLeft size={18} aria-hidden="true" /> {wechat.back}
+        <ArrowLeft size={18} aria-hidden="true" /> {back}
       </a>
       <section className="rounded-3xl border border-(--line) bg-(--surface) p-5 text-center sm:p-7">
         <h1 className="flex items-center justify-center gap-2 text-2xl font-bold">

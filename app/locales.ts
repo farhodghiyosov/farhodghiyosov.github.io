@@ -1,3 +1,5 @@
+import { about, type About } from "./about/content";
+
 export const languageNames = {
   ru: "Русский",
   tg: "Тоҷикӣ",
@@ -14,13 +16,16 @@ type Translation = {
   light: string;
   dark: string;
   title: string;
-  wechat: { back: string; scan: string; save: string };
+  about: About;
+  back: string;
+  wechat: { scan: string; save: string };
   sections: Record<SectionId, string>;
   details: Record<LinkDetail, string>;
 };
 
 export const translations: Record<Locale, Translation> = {
   ru: {
+    about: about.ru,
     language: "Язык",
     theme: "Цветовая тема",
     light: "Светлая тема",
@@ -32,8 +37,8 @@ export const translations: Record<Locale, Translation> = {
       channels: "Каналы и сообщества",
       "work-and-learning": "Работа и обучение",
     },
+    back: "К контактам",
     wechat: {
-      back: "К контактам",
       scan: "Отсканируйте код в WeChat, чтобы добавить меня в друзья. На телефоне сохраните картинку и выберите её из галереи в сканере WeChat.",
       save: "Скачать QR-код",
     },
@@ -48,6 +53,7 @@ export const translations: Record<Locale, Translation> = {
     },
   },
   tg: {
+    about: about.tg,
     language: "Забон",
     theme: "Мавзӯи ранг",
     light: "Мавзӯи равшан",
@@ -59,8 +65,8 @@ export const translations: Record<Locale, Translation> = {
       channels: "Каналҳо ва ҷомеаҳо",
       "work-and-learning": "Кор ва омӯзиш",
     },
+    back: "Ба мухотибон",
     wechat: {
-      back: "Ба мухотибон",
       scan: "Барои маро ба дӯстӣ илова кардан, рамзро дар WeChat скан кунед. Дар телефон аксро захира кунед ва онро аз галерея дар сканери WeChat интихоб кунед.",
       save: "Боргирии QR-рамз",
     },
@@ -75,6 +81,7 @@ export const translations: Record<Locale, Translation> = {
     },
   },
   en: {
+    about: about.en,
     language: "Language",
     theme: "Color theme",
     light: "Light theme",
@@ -86,8 +93,8 @@ export const translations: Record<Locale, Translation> = {
       channels: "Channels and communities",
       "work-and-learning": "Work and learning",
     },
+    back: "Back to contacts",
     wechat: {
-      back: "Back to contacts",
       scan: "Scan the code in WeChat to add me as a friend. On your phone, save the image and select it from your gallery in the WeChat scanner.",
       save: "Download QR code",
     },

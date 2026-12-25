@@ -27,21 +27,23 @@ type SocialLink = {
   detail?: LinkDetail;
 };
 
-type SocialSection = {
+export type SocialSection = {
   id: SectionId;
   links: SocialLink[];
 };
 
+export const contactSection: SocialSection = {
+  id: "contact",
+  links: [
+    { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" },
+    { brand: "whatsapp", href: "https://wa.me/992979524884", detail: "chat" },
+    { brand: "max", href: "https://max.ru/u/f9LHodD0cOJ_2BGKrPiW7b1AXCiKPaaF3U4Z5EetJlrox0q4EXkLG4DIxqs", detail: "profile" },
+    { brand: "wechat", href: "/wechat/", detail: "qr" },
+  ],
+};
+
 export const socialSections: SocialSection[] = [
-  {
-    id: "contact",
-    links: [
-      { brand: "telegram", href: "https://t.me/farhodghiyosov", detail: "chat" },
-      { brand: "whatsapp", href: "https://wa.me/992979524884", detail: "chat" },
-      { brand: "max", href: "https://max.ru/u/f9LHodD0cOJ_2BGKrPiW7b1AXCiKPaaF3U4Z5EetJlrox0q4EXkLG4DIxqs", detail: "profile" },
-      { brand: "wechat", href: "/wechat/", detail: "qr" },
-    ],
-  },
+  contactSection,
   {
     id: "profiles",
     links: [
