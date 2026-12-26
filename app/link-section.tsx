@@ -13,7 +13,7 @@ const sectionIcons = {
   "work-and-learning": BookOpen,
 };
 
-export function LinkSection({ section }: { section: SocialSection }) {
+export function LinkSection({ section, title }: { section: SocialSection; title?: string }) {
   const copy = useProfileCopy();
   const { id, links } = section;
   const SectionIcon = sectionIcons[id];
@@ -22,7 +22,7 @@ export function LinkSection({ section }: { section: SocialSection }) {
     <section className="collection" aria-labelledby={id}>
       <h2 id={id} className="flex items-center gap-2.5">
         <SectionIcon className="section-icon shrink-0" size={20} aria-hidden="true" />
-        {copy.sections[id]}
+        {title ?? copy.sections[id]}
       </h2>
       <ul role="list" className={`grid grid-cols-2 gap-2.5 ${id === "contact" ? "min-[56rem]:grid-cols-4" : "min-[48rem]:grid-cols-3"}`}>
         {links.map(({ brand, href, detail }) => {

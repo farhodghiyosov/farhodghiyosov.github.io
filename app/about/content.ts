@@ -6,7 +6,7 @@ export type About = {
   intro: string;
   work: string;
   date: string;
-  projects: { title: string; stack: string; description: string }[];
+  projects: { id: "portal" | "gateway" | "products"; title: string; stack: string; description: string }[];
   skills: string;
   tools: string;
   approach: string;
@@ -25,16 +25,19 @@ export const about: Record<Locale, About> = {
     date: "С мая 2025 года · Худжанд, Таджикистан",
     projects: [
       {
+        id: "portal",
         title: "Личный кабинет",
         stack: "Go",
         description: "Разработал API для регистрации, входа и проверки статуса идентификации клиента. Работал с сессиями и кодами подтверждения. Настраивал ограничения на число запросов по IP-адресу и идентификатору устройства."
       },
       {
+        id: "gateway",
         title: "SMS-шлюз",
         stack: "Python · Django REST Framework · FastAPI · Kafka · Redis · PostgreSQL",
         description: "Реализовал приём запросов на отправку SMS и проверку подписи HMAC. Подключил шлюз к оператору по протоколу SMPP. Чтобы найти причину сбоя, отдельно отслеживал приём сообщения оператором и доставку получателю."
       },
       {
+        id: "products",
         title: "Финансовые продукты и сайт",
         stack: "Django · PostgreSQL · Uvicorn · Nginx",
         description: "Разработал API для кредитов, вкладов и банковских карт. Сайт получает данные на таджикском, русском или английском языке. Участвовал в развёртывании сайта MATIN, настроил HTTPS и раздачу статических файлов."
@@ -56,16 +59,19 @@ export const about: Record<Locale, About> = {
     date: "Аз моҳи майи соли 2025 · Хуҷанд, Тоҷикистон",
     projects: [
       {
+        id: "portal",
         title: "Утоқи шахсӣ",
         stack: "Go",
         description: "Барои сабти ном, воридшавӣ ва санҷидани вазъи тасдиқи шахсияти муштарӣ API таҳия кардам. Бо сессияҳо ва рамзҳои тасдиқ кор кардам. Шумораи дархостҳоро аз рӯйи суроғаи IP ва шиносаи дастгоҳ маҳдуд кардам."
       },
       {
+        id: "gateway",
         title: "Шлюзи SMS",
         stack: "Python · Django REST Framework · FastAPI · Kafka · Redis · PostgreSQL",
         description: "Қабули дархостҳо барои ирсоли SMS ва санҷиши имзои HMAC-ро амалӣ кардам. Шлюзро ба оператор тавассути протоколи SMPP пайваст кардам. Барои пайдо кардани сабаби мушкилот қабул шудани паём аз ҷониби оператор ва расидани онро ба гиранда алоҳида пайгирӣ мекардам."
       },
       {
+        id: "products",
         title: "Маҳсулоти молиявӣ ва сомона",
         stack: "Django · PostgreSQL · Uvicorn · Nginx",
         description: "Барои қарзҳо, пасандозҳо ва кортҳои бонкӣ API таҳия кардам. Сомона маълумотро ба забонҳои тоҷикӣ, русӣ ва англисӣ мегирад. Дар роҳандозии сомонаи MATIN иштирок кардам, HTTPS ва пешниҳоди файлҳои статикиро танзим кардам."
@@ -87,16 +93,19 @@ export const about: Record<Locale, About> = {
     date: "Since May 2025 · Khujand, Tajikistan",
     projects: [
       {
+        id: "portal",
         title: "Customer portal",
         stack: "Go",
         description: "I built APIs for registration, sign-in and identity verification status checks. I worked on sessions and verification codes and set request limits by IP address and device identifier."
       },
       {
+        id: "gateway",
         title: "SMS gateway",
         stack: "Python · Django REST Framework · FastAPI · Kafka · Redis · PostgreSQL",
         description: "I built an API to accept SMS requests, verified HMAC signatures and connected a gateway to a mobile carrier over SMPP. To pinpoint failures, I tracked carrier acceptance and final delivery separately."
       },
       {
+        id: "products",
         title: "Financial products and website",
         stack: "Django · PostgreSQL · Uvicorn · Nginx",
         description: "I developed APIs for loans, deposits and bank cards so the website can display product information in Tajik, Russian and English. I helped deploy the MATIN website and configured HTTPS and static file serving."
