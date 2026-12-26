@@ -1,4 +1,5 @@
 import type { Locale } from "../locales";
+import { profile } from "../profile";
 
 export type About = {
   label: string;
@@ -44,7 +45,7 @@ export const about: Record<Locale, About> = {
       }
     ],
     skills: "Технологии и подход к работе",
-    tools: "В работе использую Go, Python, FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux и Git. Также знаком с TypeScript, Rust, C и C++.",
+    tools: `Программирую только на ${profile.languages}. В работе использую FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux и Git.`,
     approach: "При проектировании API продумываю, что произойдёт при повторном запросе или сбое внешнего сервиса. Настраиваю журналы так, чтобы по ним можно было проследить путь запроса через несколько систем.",
     education: "Образование и языки",
     study: "В 2023 году окончил Политехнический институт Таджикского технического университета имени академика М. С. Осими в Худжанде. Изучал программную инженерию и получил степень бакалавра.",
@@ -78,7 +79,7 @@ export const about: Record<Locale, About> = {
       }
     ],
     skills: "Технологияҳо ва тарзи кор",
-    tools: "Дар кор Go, Python, FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux ва Git-ро истифода мебарам. Бо TypeScript, Rust, C ва C++ низ шиносам.",
+    tools: `Ман танҳо бо забонҳои ${profile.languages} барномасозӣ мекунам. Дар кор FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux ва Git-ро истифода мебарам.`,
     approach: "Ҳангоми тарҳрезии API ба назар мегирам, ки дар сурати такрори дархост ё қатъи кори хидмати беруна чӣ рӯй медиҳад. Сабти рӯйдодҳоро тавре танзим мекунам, ки роҳи дархостро дар чанд низом пайгирӣ кардан мумкин бошад.",
     education: "Таҳсил ва забонҳо",
     study: "Соли 2023 Донишкадаи политехникии Донишгоҳи техникии Тоҷикистон ба номи академик М. С. Осимиро дар шаҳри Хуҷанд хатм кардам. Муҳандисии нармафзорро омӯхтам ва дараҷаи бакалавр гирифтам.",
@@ -112,7 +113,7 @@ export const about: Record<Locale, About> = {
       }
     ],
     skills: "Technologies and approach",
-    tools: "I work with Go, Python, FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux and Git. I also have experience with TypeScript, Rust, C and C++.",
+    tools: `I code exclusively in ${profile.languages}. I work with FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Kafka, Docker, Linux and Git.`,
     approach: "When designing APIs, I consider how retries and failures in external services affect a request. I use structured logs to trace requests across services.",
     education: "Education and languages",
     study: "I earned a bachelor’s degree in 2023 from the Khujand Polytechnic Institute of the Academician M. S. Osimi Tajik Technical University, where I studied software engineering.",

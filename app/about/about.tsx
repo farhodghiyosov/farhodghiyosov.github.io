@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import { LinkSection } from "../link-section";
+import { profile } from "../profile";
 import { ProfileHero } from "../profile-hero";
 import { useLocale, useProfileCopy } from "../profile-shell";
 import { brands, contactSection, github, linkedin, telegram } from "../social-links";
@@ -28,7 +29,7 @@ export default function About() {
 
   return (
     <>
-      <ProfileHero>
+      <ProfileHero headline={`${profile.role} | ${profile.languages}`}>
         <p className="max-w-2xl pt-3 leading-relaxed text-zinc-200">{about.intro}</p>
         <div className="mt-5 flex flex-wrap gap-1.5 sm:gap-2.5">
           {[telegram, linkedin, github].map(({ brand, href }) => (
