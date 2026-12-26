@@ -2,7 +2,7 @@
 
 import {
   BriefcaseBusiness, CalendarDays, ChevronDown, CodeXml, Download,
-  FileText, FileType, GraduationCap, Landmark, MessagesSquare, UserRound,
+  FileText, FileType, GraduationCap, Landmark, Link2, MessagesSquare, UserRound,
 } from "lucide-react";
 import Image from "next/image";
 import { LinkSection } from "../link-section";
@@ -31,13 +31,17 @@ export default function About() {
     <>
       <ProfileHero headline={`${profile.role} | ${profile.languages}`}>
         <p className="max-w-2xl pt-3 leading-relaxed text-zinc-200">{about.intro}</p>
-        <div className="mt-5 flex flex-wrap gap-1.5 sm:gap-2.5">
+        <div className={styles.socials}>
           {[telegram, linkedin, github].map(({ brand, href }) => (
             <a key={brand} className={styles.social} href={href}>
               <Image src={brands[brand].icon} width={20} height={20} alt="" />
               {brands[brand].name}
             </a>
           ))}
+          <a className={styles.social} href="/">
+            <Link2 size={20} className="shrink-0" aria-hidden="true" />
+            {about.allLinks}
+          </a>
         </div>
       </ProfileHero>
 

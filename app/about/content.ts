@@ -3,6 +3,7 @@ import { profile } from "../profile";
 
 export type About = {
   label: string;
+  allLinks: string;
   download: string;
   intro: string;
   work: string;
@@ -20,6 +21,7 @@ export type About = {
 export const about: Record<Locale, About> = {
   ru: {
     label: "Обо мне и резюме",
+    allLinks: "Все ссылки",
     download: "Скачать резюме",
     intro: "Разрабатываю API для финансовых сервисов и личных кабинетов. Связываю приложения с внутренними системами и внешними провайдерами.",
     work: "Моя работа в MATIN",
@@ -54,6 +56,7 @@ export const about: Record<Locale, About> = {
   },
   tg: {
     label: "Дар бораи ман ва тарҷумаи ҳол",
+    allLinks: "Ҳамаи пайвандҳо",
     download: "Боргирии тарҷумаи ҳол",
     intro: "Барои хидматҳои молиявӣ ва утоқҳои шахсӣ API месозам. Барномаҳоро ба низомҳои дохилӣ ва хидматҳои беруна пайваст мекунам.",
     work: "Кори ман дар MATIN",
@@ -88,6 +91,7 @@ export const about: Record<Locale, About> = {
   },
   en: {
     label: "About me and CV",
+    allLinks: "All links",
     download: "Download CV",
     intro: "I build APIs for financial services and customer portals. I connect applications to internal systems and external providers.",
     work: "My work at MATIN",
